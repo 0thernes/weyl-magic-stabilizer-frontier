@@ -8,7 +8,9 @@
 [![Project Status: Active](https://img.shields.io/badge/status-active-brightgreen?style=flat-square)](ROADMAP.md)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--8168--9648-A6CE39?style=flat-square)](https://orcid.org/0009-0006-8168-9648)
 
-Zero-Mathlib Lean 4.35.0 six-kernel formalization (14 headline theorems, 15 Palomar Comparator targets, 31 explicit `#print axioms` checks, and an exhaustive 471-declaration `AuditAllDecls.lean` sweep with 0 violations) and nine-language polyglot/quantum verification suite resolving a connected chain of four open problems across three 2026 preprints (`arXiv:2512.19657v2`, `arXiv:2607.07197`, `arXiv:2610.02392`).
+Zero-Mathlib Lean 4.35.0 six-kernel formalization (14 headline theorems, 15 Palomar Comparator targets, 31 explicit `#print axioms` checks, and an exhaustive 471-declaration `AuditAllDecls.lean` sweep with 0 violations) and nine-language polyglot/quantum verification suite covering four questions across three preprints (`arXiv:2512.19657v2`, `arXiv:2607.07197`, `arXiv:2610.02392`).
+
+The continuous qutrit SIC family already gave a public refutation of Erew–Goldstein Conjecture 1 on 7 October 2026. This work gives an independent exact certificate for a specific fiducial. The low-mana part of Conjecture 2 and the matching global upper bound for two-qudit Alltop attainment remain open. [Earlier qutrit SIC refutation](https://github.com/the-omega-institute/trureturing/commit/22bd3425f29b50dc67fab1669db95cc189ea30f5)
 
 ![Weyl-Heisenberg Magic, Clifford Stabilizers & Singer Codes Overview](docs/media/social-preview.png)
 

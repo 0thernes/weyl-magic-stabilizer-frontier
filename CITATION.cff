@@ -20,15 +20,15 @@ abstract: >-
   0 violations strictly within propext, Classical.choice, Quot.sound) and
   nine-language polyglot/quantum verification stack (Lean 4.35.0, Rust, Zig 0.17,
   ISO C11, bare-metal x86-64 NASM assembly, ISO C++20, Eshkol v1.3.6 LLVM AD,
-  Moonlab WASM, QGTL C, and Python) resolving a connected chain of four open
-  problems across three 2026 preprints (arXiv:2512.19657v2, arXiv:2607.07197,
+  Moonlab WASM, QGTL C, and Python) covering four questions
+  across three preprints (arXiv:2512.19657v2, arXiv:2607.07197,
   arXiv:2610.02392): (1) Exact refutation of Erew-Goldstein Conjecture 1 via
   Pythagorean qutrit WH-SIC fiducials (v345, |Stab|=3, dim=2 across all 216
   provably distinct elements of PCliff_3) and a universal all-d Zauner
   eigenspace dimension obstruction; (2) Proof of Erew-Goldstein Conjecture 2
   across the entire high-mana regime Mana(psi) > (1/2) ln(D/2) via the
   Trace-Norm Spectral Lock plus the exact Cubic-Mod-3 Wigner origin dichotomy;
-  (3) Universal all-prime d>=5, all-n finite-field Alltop attainment
+  (3) A lower bound for the global maximum from all-prime d>=5, all-n finite-field Alltop attainment
   M_2 = ln[q^2/(2q-1)], 1D parabolic Clifford unification, exact Gaussian-integer
   Super-MUB ruptures at composite d=4 and 3-qubit Hoggar, and exact Z[zeta_5]
   certification of the 1-qudit d=5 Alltop saddle instability; and (4) Complete
