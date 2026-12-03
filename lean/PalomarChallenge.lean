@@ -786,7 +786,7 @@ abbrev T3bStmt : Prop :=
 
 abbrev T3cStmt : Prop :=
   (∀ (D : Nat) (hD : D ≥ 2) (N : Int) (p : Fin (D * D) → Int),
-    p ⟨0, Nat.mul_pos (by omega) (by omega)⟩ = N →
+    p ⟨0, Nat.mul_pos (Nat.lt_of_lt_of_le (Nat.zero_lt_succ 1) hD) (Nat.lt_of_lt_of_le (Nat.zero_lt_succ 1) hD)⟩ = N →
     sumFin p = (D : Int) * N →
     ((D : Int) + 1) * sumFin (fun k : Fin (D * D) => p k * p k) ≥ 2 * (D : Int) * (N * N) ∧
     (2 * (D : Int) - 1) * ((D : Int) + 1) - 2 * ((D : Int) * (D : Int)) = (D : Int) - 1 ∧
