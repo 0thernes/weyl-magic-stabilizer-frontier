@@ -321,18 +321,10 @@ theorem welch_bound_and_mub_gap (D : Nat) (hD : D ≥ 2) (N : Int)
 
 /-- Tail-recursive integer summation over `0..n-1` for ultra-low kernel stack depth. -/
 @[expose] def sumNatInt (n : Nat) (f : Nat → Int) : Int :=
-  let rec go (k : Nat) (acc : Int) : Int :=
-    match k with
-    | 0 => acc
-    | j + 1 => go j (acc + f j)
-  go n 0
+  Nat.rec (fun acc => acc) (fun j ih acc => ih (acc + f j)) n 0
 
 @[expose] def sumNatGauss (n : Nat) (f : Nat → GaussInt) : GaussInt :=
-  let rec go (k : Nat) (acc : GaussInt) : GaussInt :=
-    match k with
-    | 0 => acc
-    | j + 1 => go j (GaussInt.add acc (f j))
-  go n GaussInt.zero
+  Nat.rec (fun acc => acc) (fun j ih acc => ih (GaussInt.add acc (f j))) n GaussInt.zero
 
 @[expose] def hoggarFourthMoment : Int :=
   sumNatInt 8 fun a =>

@@ -81,10 +81,7 @@ theorem isCollinear_of_scale (s : Zeta12) (u : Vec3) :
 /-- Action of Weyl-Heisenberg displacement `X^p Z^q` on `Vec3`. -/
 @[expose] def actWH (p q : Nat) (v : Vec3) : Vec3 :=
   let get (k : Nat) : Zeta12 :=
-    match k % 3 with
-    | 0 => v.v0
-    | 1 => v.v1
-    | _ => v.v2
+    if k % 3 == 0 then v.v0 else if k % 3 == 1 then v.v1 else v.v2
   let coord (y : Nat) : Zeta12 :=
     let x := (y + 3 - p % 3) % 3
     Zeta12.mul (Zeta12.powOmega (q * x)) (get x)
