@@ -38,28 +38,28 @@ sources:
   relationship: other
   author_endorsement: participated
   note: Original zero-Mathlib Lean 4.35.0 formalization and preprint (v2.0.0; SWHID swh:1:snp:f5d459ee8888a15fc0310532d3c6ba402835c939).
-- title: SIC-POVMs and Clifford stabilizers (arXiv:2512.19657v2)
+- title: "Extremizing Measures of Magic on Pure States by Clifford-stabilizer States"
   authors:
-  - Erew
-  - Goldstein
+  - Muhammad Erew
+  - Moshe Goldstein
   id: https://arxiv.org/abs/2512.19657v2
   type: preprint
   relationship: background
   author_endorsement: not-contacted
-- title: Two-qudit maximal magic Pareto frontier (arXiv:2607.07197)
+- title: "Analytical Landscape of Maximal Magic for Two-Qutrit States and Beyond"
   authors:
-  - Knipfer
-  - Roman
-  - Matcheva
-  - Matchev
+  - Marco Knipfer
+  - Alexander Roman
+  - Katia Matcheva
+  - Konstantin T. Matchev
   id: https://arxiv.org/abs/2607.07197
   type: preprint
   relationship: background
   author_endorsement: not-contacted
-- title: Projective-geometry Singer qudit codes (arXiv:2610.02392)
+- title: "Singer-Difference-Set Qudit Stabilizer Codes from Non-Degenerate Quadrics in PG(d,q): Construction, Structural Theorems, and Monte-Carlo Performance"
   authors:
-  - Kulhandjian
-  - Hanzo
+  - Michel Kulhandjian
+  - Lajos Hanzo
   id: https://arxiv.org/abs/2610.02392
   type: preprint
   relationship: background
